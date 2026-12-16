@@ -1,3 +1,65 @@
+<style>
+  .card-member {
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .card-member:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.3) !important;
+  }
+
+  /* Container mit festem Seitenverhältnis, beide Bilder liegen übereinander */
+  .member-img-wrap {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 650 / 350;
+    background: #fff;
+  }
+
+  .member-img-wrap img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    transition: opacity 0.4s ease, transform 0.5s ease;
+  }
+
+  /* Logo: komplett sichtbar, nicht abgeschnitten */
+  .member-img-wrap .img-logo {
+    object-fit: contain;
+    padding: 1.5rem;
+    opacity: 1;
+  }
+
+  /* Teamfoto: füllt die Karte, zunächst unsichtbar */
+  .member-img-wrap .img-photo {
+    object-fit: cover;
+    opacity: 0;
+    transform: scale(1.05);
+  }
+
+  .card-member:hover .img-logo {
+    opacity: 0;
+  }
+
+  .card-member:hover .img-photo {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .card-member,
+    .member-img-wrap img {
+      transition: none;
+    }
+    .card-member:hover {
+      transform: none;
+    }
+  }
+</style>
+
 <section id="members">
   <h2 class="section-heading">Die Vereine</h2>
   <hr class="primary">
@@ -8,7 +70,11 @@
       <div class="col-lg-4 col-12 p-3">
         <div class="card shadow rounded h-100 card-member">
           {% if member.image %}
-          <img src="{{ member.image }}" class="img-responsive member-image h-100" alt="{{member.name}}" title="{{member.name}}">
+          {% assign logo_src = member.logo | default: member.image | replace: 'img/members/', 'img/logos/' %}
+          <div class="member-img-wrap">
+            <img src="{{ logo_src }}" class="img-logo" alt="Logo {{ member.name }}" title="{{ member.name }}">
+            <img src="{{ member.image }}" class="img-photo" alt="{{ member.name }}" loading="lazy">
+          </div>
           {% else %}
           <img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg' viewBox%3D'0 0 650 350'%2F%3E" class="img-responsive member-image h-100" alt="leeres Bild">
           {% endif %}
@@ -35,8 +101,6 @@
                   <a href="{{ member.instagram }}" target="_blank" rel="noopener noreferrer" tabindex="0" class="btn btn-light btn-sm page-scroll" aria-label="Instagram von {{ member.name }}"> <i class="fa fa-instagram" aria-hidden="true"></i> </a>
                 </div>
               </div>
-
-
             </div>
           </div>
         </div>
@@ -56,7 +120,11 @@
       <div class="col-lg-4 col-12 p-3">
         <div class="card shadow rounded h-100 card-member">
           {% if member.image %}
-          <img src="{{ member.image }}" class="img-responsive member-image h-100" alt="{{member.name}}" title="{{member.name}}">
+          {% assign logo_src = member.logo | default: member.image | replace: 'img/members/', 'img/logos/' %}
+          <div class="member-img-wrap">
+            <img src="{{ logo_src }}" class="img-logo" alt="Logo {{ member.name }}" title="{{ member.name }}">
+            <img src="{{ member.image }}" class="img-photo" alt="{{ member.name }}" loading="lazy">
+          </div>
           {% else %}
           <img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg' viewBox%3D'0 0 650 350'%2F%3E" class="img-responsive member-image h-100" alt="leeres Bild">
           {% endif %}
@@ -83,7 +151,6 @@
                   <a href="{{ member.instagram }}" target="_blank" rel="noopener noreferrer" tabindex="0" class="btn btn-light btn-sm page-scroll" aria-label="Instagram von {{ member.name }}"> <i class="fa fa-instagram" aria-hidden="true"></i> </a>
                 </div>
               </div>
-
             </div>
           </div>
         </div>
@@ -91,5 +158,4 @@
       {% endfor %}
     </div>
   </div>
-</section>
 </section>
