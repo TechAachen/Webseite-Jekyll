@@ -2,7 +2,7 @@
   type: Mitglied
   since: 2019
   image: img/members/addi.jpg
-  logo: img/members/Addi.png
+  logo: img/members/ADDI_logo.svg
   link: https://www.aachen-drone.de/
   instagram: https://www.instagram.com/aachendrone/?hl=de
   order: addi
@@ -14,7 +14,7 @@
   type: Mitglied
   since: 2017
   image: img/members/rca.jpg
-  logo: img/members/ADDI.svg
+  logo: img/members/RCA_logo.svg
   link: http://www.roboterclub.rwth-aachen.de/
   instagram: https://www.instagram.com/rca_ev/
   order: roboterclub
@@ -27,6 +27,7 @@
   type: Mitglied
   since: 2017
   image: img/members/sonnenwagen.jpg
+  logo: img/members/Sonnenwagen_logo.svg
   link: https://www.sonnenwagen.org/
   instagram: https://www.instagram.com/sonnenwagenaachen/
   order: sonnewagen
@@ -40,6 +41,7 @@
   type: Mitglied
   since: 2017
   image: img/members/ecurie.jpg
+  logo: img/members/EcurieAix_logo.svg
   link: http://ecurie-aix.de/
   instagram: https://www.instagram.com/ecurieaix/
   order: ecurie
@@ -52,6 +54,7 @@
   type: Mitglied
   since: 2017
   image: img/members/fva.jpg
+  logo: img/members/FVA_logo.svg
   link: http://www.fva.rwth-aachen.de/
   instagram: https://www.instagram.com/fva1920/
   order: flugwissenschaftliche-vereinigung-aachen
@@ -64,6 +67,7 @@
   type: Mitglied
   since: 2017
   image: img/members/studiwerkstatt.jpg
+  logo: img/members/Studiwerkstatt_logo.svg
   link: http://studiwerkstatt.de/
   instagram: https://www.instagram.com/studiwerkstatt.de/
   order: studiwerkstatt
@@ -76,6 +80,7 @@
   type: Mitglied
   since: 2018
   image: img/members/enactus.jpg
+  logo: img/members/Enactus_logo.svg
   link: http://aachen.enactus.de/
   instagram: https://www.instagram.com/enactusaachen/
   order: enactus
@@ -89,6 +94,7 @@
   type: Mitglied
   since: 2021
   image: img/members/autak.jpg
+  logo: img/members/Autak_logo.svg
   link: https://autak.org/
   instagram: https://www.instagram.com/autak.wheelchair/
   order: autak
@@ -102,6 +108,7 @@
   type: Mitglied
   since: 2021
   image: img/members/ecogenium.jpg
+  logo: img/members/Ecogenium_logo.png
   link: https://www.ecogenium.com/
   instagram: https://www.instagram.com/ecogenium/
   order: ecogenium
@@ -113,6 +120,7 @@
   type: Mitglied
   since: 2020
   image: img/members/spaceteam.jpg
+  logo: img/members/STA_logo.svg
   link: https://www.spaceteamaachen.de/
   instagram: https://www.instagram.com/spaceteamaachen/
   order: spaceteam
@@ -125,6 +133,7 @@
   type: Mitglied
   since: 2021
   image: img/members/MoonAixperts.jpg
+  logo: img/members/Moonaixperts_logo.svg
   link: https://www.moonaixperts.de/
   instagran: https://www.instagram.com/moonaixperts/
   order: moonaixperts
