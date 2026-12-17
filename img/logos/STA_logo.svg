@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 1000 848" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;">
+    <path d="M253.47,112.938C300.325,63.493 358.314,26.507 425.424,11.449C449.28,6.096 460.226,5.555 484.506,5.078C493.397,4.904 526.23,4.565 539.891,6.06C555.724,7.793 574.829,11.605 589.696,15.79C609.546,21.378 628.122,28.659 646.865,37.419C718.827,71.054 780.663,138.217 811.142,211.196C842.174,285.497 836.675,370.531 816.022,446.865C803.513,493.101 773.635,536.101 740.827,570.378C692.418,620.955 625.255,655.374 556.175,666.474C523.29,671.758 490.67,670.617 457.694,667.065C442.495,665.427 422.528,663.146 406.965,658.796C386.925,653.196 365.773,643.292 348.047,633.868C306.696,611.883 266.231,582.58 237.16,545.438C221.013,524.807 208.769,501.011 197.948,477.269C185.39,449.716 172.283,419.653 168.576,389.236C159.656,316.045 170.008,234.288 209.97,170.659C221.711,151.963 239.578,130.009 253.47,112.938Z" style="fill:rgb(27,30,59);stroke:rgb(27,30,59);stroke-width:6.25px;"/>
+    <g>
+        <path d="M462.611,225.348L462.611,238.238" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M462.611,238.238L462.213,264.458" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M462.213,264.458L462.213,280.928" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M462.213,280.928L462.303,307.703" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M462.303,307.703L462.713,472.072" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M462.713,472.072L423.94,503.422" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M423.94,503.422L422.975,354.399" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M422.975,354.399L461.874,318.524" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+    </g>
+    <g transform="matrix(-1,0,0,1,1000.31,1.41235)">
+        <path d="M462.611,225.348L462.611,238.238" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M462.611,238.238L462.213,264.458" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M462.213,264.458L462.213,280.928" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M462.213,280.928L462.303,307.703" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M462.303,307.703L462.713,472.072" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M462.713,472.072L423.94,503.422" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M423.94,503.422L422.975,354.399" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M422.975,354.399L461.874,318.524" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+    </g>
+    <path d="M462.992,200.691L468.379,184.454L474.971,161.856L481.205,141.026L489.556,112.812L496.266,90.488L500.378,76.689L526.765,167.908L500.378,76.689L524.815,160.911L532.44,185.697L536.9,199.68L526.765,167.908L526.799,167.359L473.437,167.116L473.765,165.989L500.378,76.689" style="fill:none;stroke:rgb(240,55,44);stroke-width:6.25px;stroke-miterlimit:1;"/>
+    <g>
+        <path d="M274.49,204.989C271.404,211.069 268.317,217.148 265.231,223.228" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M265.231,223.228C264.49,225.05 263.75,226.873 263.009,228.695" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M263.009,228.695C261.064,232.692 259.119,236.689 257.174,240.687" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M252.614,252.987C254.134,248.887 255.654,244.787 257.174,240.687" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M252.614,252.987C250.869,258.694 249.123,264.401 247.377,270.108" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M247.377,270.108C246.31,274.438 245.242,278.769 244.175,283.099" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M244.175,283.099C243.159,288.618 242.143,294.138 241.127,299.658" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M241.127,299.658C240.694,304.57 240.262,309.483 239.829,314.395" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M239.829,314.395C239.39,322.235 238.951,330.075 238.512,337.915" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M238.512,337.915C238.877,346.369 239.241,354.823 239.606,363.277" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M239.606,363.277C240.415,370.112 241.224,376.948 242.033,383.783" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M242.033,383.783C243.671,390.847 245.308,397.912 246.945,404.977" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M246.945,404.977C248.989,411.544 251.032,418.11 253.076,424.677" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M253.076,424.677C255.963,431.926 258.85,439.176 261.737,446.425" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M261.737,446.425C264.761,452.272 267.785,458.119 270.808,463.966" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M270.808,463.966C274.074,469.207 277.34,474.448 280.606,479.689" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M280.606,479.689C284.562,485.152 288.519,490.615 292.475,496.077" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M292.475,496.077C296.779,501.514 301.083,506.95 305.388,512.386" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M305.388,512.386C310.556,517.564 315.723,522.743 320.891,527.921" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M320.891,527.921C325.823,532.35 330.755,536.779 335.687,541.207" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M335.687,541.207C339.208,543.818 342.729,546.428 346.25,549.038" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M346.25,549.038C349.596,551.451 352.942,553.863 356.288,556.276" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M356.288,556.276C360.318,558.848 364.348,561.42 368.378,563.992" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M368.378,563.992C372.907,566.293 377.436,568.595 381.965,570.897" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M381.965,570.897C386.571,573.084 391.177,575.271 395.783,577.458" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M395.783,577.458C400.522,579.351 405.26,581.244 409.999,583.137" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M409.999,583.137C414.337,584.494 418.676,585.851 423.015,587.208" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M423.015,587.208C427.876,588.701 432.737,590.194 437.598,591.687" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M437.598,591.687C443.537,592.938 449.476,594.189 455.415,595.44" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M455.415,595.44C457.569,595.656 459.723,595.872 461.877,596.087" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M462.128,517.03C462.041,542.343 461.954,567.655 461.867,592.968" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+    </g>
+    <g transform="matrix(-1,0,0,1,1000.61,0.498085)">
+        <path d="M274.49,204.989C271.404,211.069 268.317,217.148 265.231,223.228" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M265.231,223.228C264.49,225.05 263.75,226.873 263.009,228.695" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M263.009,228.695C261.064,232.692 259.119,236.689 257.174,240.687" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M252.614,252.987C254.134,248.887 255.654,244.787 257.174,240.687" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M252.614,252.987C250.869,258.694 249.123,264.401 247.377,270.108" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M247.377,270.108C246.31,274.438 245.242,278.769 244.175,283.099" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M244.175,283.099C243.159,288.618 242.143,294.138 241.127,299.658" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M241.127,299.658C240.694,304.57 240.262,309.483 239.829,314.395" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M239.829,314.395C239.39,322.235 238.951,330.075 238.512,337.915" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M238.512,337.915C238.877,346.369 239.241,354.823 239.606,363.277" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M239.606,363.277C240.415,370.112 241.224,376.948 242.033,383.783" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M242.033,383.783C243.671,390.847 245.308,397.912 246.945,404.977" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M246.945,404.977C248.989,411.544 251.032,418.11 253.076,424.677" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M253.076,424.677C255.963,431.926 258.85,439.176 261.737,446.425" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M261.737,446.425C264.761,452.272 267.785,458.119 270.808,463.966" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M270.808,463.966C274.074,469.207 277.34,474.448 280.606,479.689" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M280.606,479.689C284.562,485.152 288.519,490.615 292.475,496.077" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M292.475,496.077C296.779,501.514 301.083,506.95 305.388,512.386" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M305.388,512.386C310.556,517.564 315.723,522.743 320.891,527.921" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M320.891,527.921C325.823,532.35 330.755,536.779 335.687,541.207" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M335.687,541.207C339.208,543.818 342.729,546.428 346.25,549.038" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M346.25,549.038C349.596,551.451 352.942,553.863 356.288,556.276" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M356.288,556.276C360.318,558.848 364.348,561.42 368.378,563.992" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M368.378,563.992C372.907,566.293 377.436,568.595 381.965,570.897" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M381.965,570.897C386.571,573.084 391.177,575.271 395.783,577.458" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M395.783,577.458C400.522,579.351 405.26,581.244 409.999,583.137" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M409.999,583.137C414.337,584.494 418.676,585.851 423.015,587.208" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M423.015,587.208C427.876,588.701 432.737,590.194 437.598,591.687" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M437.598,591.687C443.537,592.938 449.476,594.189 455.415,595.44" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M455.415,595.44C457.569,595.656 459.723,595.872 461.877,596.087" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+        <path d="M462.128,517.03C462.041,542.343 461.954,567.655 461.867,592.968" style="fill:none;stroke:white;stroke-width:6.25px;stroke-miterlimit:1;"/>
+    </g>
+</svg>
