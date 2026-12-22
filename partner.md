@@ -9,7 +9,9 @@ dauerhaftepartner:
     url:  https://aisler.net/
   - name: AeroDesignWorks GmbH
     logo: "img/partners/AeroDesignWorks_Logo.svg"
-    url:  https://www.aerodesignworks.com/ 
+    url:  https://www.aerodesignworks.com/
+  - name: PearlCap GmbH & Co KG
+    logo: "img/partners/PearlCap_logo_violett_slogan.svg"
 
 unterstuetzer:
   - name: proRWTH
