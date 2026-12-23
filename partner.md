@@ -2,14 +2,16 @@
 layout: partnerpage
 title: Partner
 dauerhaftepartner:
-  - name: Leadrive Technology Germany GmbH
-    logo: img/partners/leadrive.svg
+  - name: AeroDesignWorks GmbH
+    logo: "img/partners/AeroDesignWorks_Logo.svg"
+    url:  https://www.aerodesignworks.com/
   - name: AISLER Germany GmbH
     logo: "img/partners/AISLER_PowerfulPrototyping_1by2.svg"
     url:  https://aisler.net/
-  - name: AeroDesignWorks GmbH
-    logo: "img/partners/AeroDesignWorks_Logo.svg"
-    url:  https://www.aerodesignworks.com/ 
+  - name: Leadrive Technology Germany GmbH
+    logo: img/partners/leadrive.svg
+  - name: PearlCap GmbH & Co KG
+    logo: "img/partners/PearlCap_logo_violett_slogan.svg"
 
 unterstuetzer:
   - name: proRWTH
