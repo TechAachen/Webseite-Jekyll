@@ -1,16 +1,27 @@
-<ul class="list-group list-group-flush">
-  {% assign heute = site.time | date: "%Y%m%d" | plus: 0 %}
-  {% assign termine = site.data.events | concat: site.data.calendar | sort: "datum" %}
-  {% for termin in termine %}
-    {% assign tag = termin.datum | date: "%Y%m%d" | plus: 0 %}
-    {% if tag >= heute %}
-      <li class="list-group-item py-3">
-        <small class="text-muted">
-          {{ termin.datum | date: "%d.%m.%Y" }}{% if termin.uhrzeit %}, {{ termin.uhrzeit }}{% endif %}
-        </small>
-        <h5 class="mb-1">{{ termin.title }}</h5>
-        <span>{{ termin.ort }}</span>
-      </li>
-    {% endif %}
-  {% endfor %}
-</ul>
+<section>
+  <h2 class="section-heading text-center">Termine</h2>
+  <hr class="primary">
+
+  <div class="row justify-content-center">
+    <div class="col-12 col-md-8 col-lg-6">
+      <div class="card rounded shadow" style="min-height: 500px;">
+        <ul class="list-group list-group-flush">
+          {% assign heute = site.time | date: "%Y%m%d" | plus: 0 %}
+          {% assign termine = site.data.events | concat: site.data.calendar | sort: "datum" %}
+          {% for termin in termine %}
+            {% assign tag = termin.datum | date: "%Y%m%d" | plus: 0 %}
+            {% if tag >= heute %}
+              <li class="list-group-item py-3">
+                <small class="text-muted">
+                  {{ termin.datum | date: "%d.%m.%Y" }}{% if termin.uhrzeit %}, {{ termin.uhrzeit }}{% endif %}
+                </small>
+                <h5 class="mb-1">{{ termin.title }}</h5>
+                <span>{{ termin.ort }}</span>
+              </li>
+            {% endif %}
+          {% endfor %}
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
