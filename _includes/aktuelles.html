@@ -1,5 +1,21 @@
 <section>
-  <h2>Aktuelles</h2>
+  <h2 class="aktuelles-titel">Aktuelles</h2>
+
+<style>
+  .aktuelles-titel {
+    text-align: center;
+    margin-bottom: 2rem;
+  }
+
+  .aktuelles-titel::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 4px;
+    margin: 0.75rem auto 0;
+    background-color: #28a745;
+  }
+</style>
 
   <div id="aktuellesCarousel" class="carousel slide card rounded shadow overflow-hidden"
        data-ride="carousel" data-interval="4000">
