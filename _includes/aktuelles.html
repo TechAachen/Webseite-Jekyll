@@ -11,7 +11,7 @@
         {% if bild.path contains "/img/diashow/" %}
           {% if endung == ".jpg" or endung == ".jpeg" or endung == ".png" or endung == ".webp" %}
             <div class="carousel-item{% if erstes %} active{% endif %}">
-              <img src="{{ bild.path | relative_url }}" class="d-block w-100"
+              <img src="{{ bild.path | remove_first: '/' }}" class="d-block w-100"
                    style="height: 400px; object-fit: cover;" alt="Aktuelles Foto unserer Mitglieder">
             </div>
             {% assign erstes = false %}
