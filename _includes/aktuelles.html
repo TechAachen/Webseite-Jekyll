@@ -8,7 +8,7 @@
       {% assign erstes = true %}
       {% for bild in site.static_files %}
         {% assign endung = bild.extname | downcase %}
-        {% if bild.path contains "/img/aktuelles/" %}
+        {% if bild.path contains "/img/Diashow/" %}
           {% if endung == ".jpg" or endung == ".jpeg" or endung == ".png" or endung == ".webp" %}
             <div class="carousel-item{% if erstes %} active{% endif %}">
               <img src="{{ bild.path | relative_url }}" class="d-block w-100"
