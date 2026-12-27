@@ -7,14 +7,14 @@
       <div class="card rounded shadow" style="min-height: 500px;">
         <ul class="list-group list-group-flush">
           {% assign heute = site.time | date: "%Y%m%d" | plus: 0 %}
-          {% assign termine = site.data.aktuelle_termine | sort: "datum" %}
+          {% assign termine = site.data.events | concat: site.data.calendar | sort: "date" %}
           {% for termin in termine %}
-            {% assign tag = termin.datum | date: "%Y%m%d" | plus: 0 %}
+            {% assign tag = termin.date | date: "%Y%m%d" | plus: 0 %}
             {% if tag >= heute %}
               <li class="list-group-item py-3">
-                <small class="text-muted">{{ termin.datum | date: "%d.%m.%Y" }}</small>
-                <h5 class="mb-1">{{ termin.titel }}</h5>
-                <span>{{ termin.ort }}</span>
+                <small class="text-muted">{{ termin.date | date: "%d.%m.%Y" }}</small>
+                <h5 class="mb-1">{{ termin.title }}</h5>
+                <span>{{ termin.location }}</span>
               </li>
             {% endif %}
           {% endfor %}
