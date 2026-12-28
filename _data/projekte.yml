@@ -1,3 +1,57 @@
+- title: "TechAachen Werkstatt"
+  archived: false
+  image: "img/projects/techturbo_2025.jpg"
+  link: "techturbo2026.html"
+  text_english: |
+    Hello
+  text: |
+    Hallo
+
+- title: "Workshops"
+  archived: false
+  image: "img/projects/techturbo_2025.jpg"
+  link: "techturbo2026.html"
+  text_english: |
+    Hello
+  text: |
+    Hallo
+
+- title: "Gebündeltes Marketing"
+  archived: false
+  image: "img/projects/techturbo_2025.jpg"
+  link: "techturbo2026.html"
+  text_english: |
+    Hello
+  text: |
+    Hallo
+
+- title: "Gemeinsamer Transporter"
+  archived: false
+  image: "img/projects/techturbo_2025.jpg"
+  link: "techturbo2026.html"
+  text_english: |
+    Hello
+  text: |
+    Hallo
+
+- title: "Anrechnung Vereinsarbeit"
+  archived: false
+  image: "img/projects/techturbo_2025.jpg"
+  link: "techturbo2026.html"
+  text_english: |
+    Hello
+  text: |
+    Hallo
+
+- title: "Sommerfest 2026"
+  archived: true
+  image: "img/projects/techturbo_2025.jpg"
+  link: "techturbo2026.html"
+  text_english: |
+    Hello
+  text: |
+    Hallo
+    
 - title: "Nachwuchsförderung MINT"
   archived: false
   image: "img/projects/NachwuchsförderungMINT.jpg"
