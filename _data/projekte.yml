@@ -46,7 +46,7 @@
 - title: "Sommerfest 2026"
   archived: true
   image: "img/projects/techturbo_2025.jpg"
-  link: "techturbo2026.html"
+  link: "Sommerfest2026.html"
   text_english: |
     Hello
   text: |
@@ -55,7 +55,7 @@
 - title: "Nachwuchsförderung MINT"
   archived: false
   image: "img/projects/NachwuchsförderungMINT.jpg"
-  link: "MINT.html"
+  link: "Nachwuchsfoerderung_MINT.html"
   text_english: |
     We visit schools in the Aachen region to introduce our student initiatives and exciting STEM degree programs, inspiring students to explore technology, science, and student engagement. Through presentations and demonstrations of our prototypes, we aim to attract new members, spark interest in our projects, and build opportunities for long-term financial support.
   text: |
