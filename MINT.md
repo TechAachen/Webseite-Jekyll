@@ -1,90 +1,68 @@
----
-layout: paperwork2
-title: TechTurbo 2026
-titleimg1110: img/techturbo/TechTurbo_Gruppenbild2025.jpg
-slogan: TechTurbo 2026
----
+<section id="recap">
+  <div class="container">
+    <h2 class="section-heading text-center">TechTurbo 2026 – Recap</h2>
+    <hr class="primary">
 
-<div class="row">
-  <div style="margin-left: auto; margin-right: auto;"><a href="https://shop.techaachen.de/TechAachen/TT26/" class="btn btn-primary btn-xl" title="Anmeldung">Anmeldung</a></div>
-</div>
-<br />
+    <h3 class="text-center">3 Tage Workshops, Teamarbeit und Glühwein in der Eifel</h3>
+    <p>
+      Vom 26. bis 29. November 2026 ging es für das TechTurbo nach Gemünd in die Eifel.
+      Über 100 Studierende kamen im Gästehaus Auszeit Eifel zusammen, um Neues zu lernen,
+      an Projekten zu arbeiten und sich über die Vereine hinweg kennenzulernen.
+    </p>
 
-## 3 Tage technische Skills erweitern, Networking und Spaß in der Eifel!
-Vom 26. bis 29. November 2026 fahren über 100 Studierende gemeinsam in 
-die Eifel für ein Wochenende voller Workshops, Austausch, Teamarbeit und Glühwein am Kamin!
+    <img src="img/techturbo/breit_aixtreme.jpg" class="img-fluid w-100 rounded shadow my-3" alt="Workshop beim TechTurbo">
 
-Ob du neue Skills lernen, dein Projekt voranbringen oder einfach andere motivierte Studierende kennenlernen willst, das 
-Wochenende ist die perfekte Gelegenheit dafür. Neben spannenden Workshops und Gelegenheiten zur Zusammenarbeit in 
-verschiedenen Konferenzräume und Arbeitsräume erwarten dich auch Freizeitaktivitäten wie Wandern, Sport in der 
-Turnhalle und natürlich gemütliche Abende mit Musik und Glühwein.
+    <h3 class="mt-4">Lernen und anpacken</h3>
+    <p>
+      In den Workshops konnten die Teilnehmenden ihre technischen Skills erweitern.
+      Die Konferenz- und Arbeitsräume boten außerdem Platz, um gemeinsam
+      die eigenen Projekte voranzubringen.
+    </p>
 
-## Anmeldung & Plätze
+    <div class="row">
+      <div class="col-md-6 col-12 p-2">
+        <img src="img/techturbo/breit_addi.jpg" class="recap-bild rounded shadow" alt="Workshop beim TechTurbo">
+      </div>
+      <div class="col-md-6 col-12 p-2">
+        <img src="img/techturbo/breit_WE.jpg" class="recap-bild rounded shadow" alt="Workshop beim TechTurbo">
+      </div>
+    </div>
 
-Dieses Jahr stehen ca. 135 Plätze zur Verfügung. First come, first served! Die Anmeldung ist **bis zum ~~16.~~ 24.11.2026** möglich.
+    <h3 class="mt-4">Mehr als Workshops</h3>
+    <p>
+      Neben dem fachlichen Programm blieb Zeit für Bewegung in der Turnhalle,
+      gemeinsames Kochen und gemütliche Abende. Genau dabei entstehen oft die
+      Kontakte, die auch nach dem Wochenende bleiben.
+    </p>
 
-- Einzelpersonen können sich hier über unsere Website anmelden.  
-- Vereine haben die Möglichkeit, ein kleines Kontingent zu reservieren – besonders falls ihr mit neuen Mitgliedern 
-rechnet, die sich jetzt noch nicht anmelden können. Kontaktiert uns dazu!
+    <div class="row">
+      <div class="col-md-4 col-12 p-2">
+        <img src="img/techturbo/hochkant_gruppe.jpg" class="img-fluid rounded shadow" alt="Gruppenfoto">
+      </div>
+      <div class="col-md-4 col-12 p-2">
+        <img src="img/techturbo/hochkant_kochen.jpg" class="img-fluid rounded shadow" alt="Gemeinsames Kochen">
+      </div>
+      <div class="col-md-4 col-12 p-2">
+        <img src="img/techturbo/hochkant_tischtennis.jpg" class="img-fluid rounded shadow" alt="Tischtennis">
+      </div>
+    </div>
 
-{% include techturboimpressions1.html techturbo1impressions=site.data.techturbo26.techturbo1impressions %}
+    <h3 class="mt-4">Danke!</h3>
+    <p>
+      Ein großes Dankeschön an alle Teilnehmenden, Workshop-Leitenden und das Orga-Team.
+      Danke auch an unsere Sponsoren und Unterstützer AISLER, CADFEM, Leadrive Technology,
+      PearlCap, Plange und CAPAUL, die dieses Wochenende möglich gemacht haben.
+    </p>
+  </div>
+</section>
 
-## Kosten
-
-Die Eigenbeteiligung beträgt **45 Euro**.
-
-Nach aktueller Kalkulation kostet das Wochenende etwa 180 Euro pro Person, aber dank Fördermitteln und Sponsoren 
-übernehmen wir den Großteil der Kosten.  
-Sollten die 45 Euro für jemanden zu hoch sein – kein Problem! Meldet euch einfach bei uns, und wir übernehmen die
-Kosten vollständig.  
-*(Nicht-Studierende müssen leider die vollen Kosten tragen.)*
-
-Das Ticket kann jederzeit an eine andere Person weitergegeben werden. Bei Stornierung fallen jedoch bis zu 25 €
-Bearbeitungsgebühr an. 
-Sofern das Event voll finanziert ist, können diese Kosten sinken. Falls das Event durch TechAachen abgesagt werden muss, 
-werden die vollen Kosten erstattet.
-
-{% include techturboimpressions3.html techturbo3impressions=site.data.techturbo26.techturbo3impressions %}
-
-
-## Unterkunft
-
-Wir übernachten im **Gästehaus Auszeit Eifel** in Gemünd:  
-👉 [https://www.auszeiteifel-gaestehaus.de](https://www.auszeiteifel-gaestehaus.de)
-
-**Adresse:**  
-Auf d. Batterie 9, 53937 Schleiden
-
-Dort haben wir genug Platz zum Arbeiten, Netzwerken und Entspannen:
-
-- große Konferenzräume  
-- Gruppen- und Stillarbeitsräume  
-- eine Turnhalle  
-- ein weitläufiges Außengelände
-
-**Anreise:** Donnerstag, 26. November, zwischen 17 und 19 Uhr  
-**Offizieller Start:** Donnerstag, 19 Uhr  
-**Abreise:** Sonntag, 29. November, gegen 14 Uhr
-
-Ihr könnt euch in Fahrgemeinschaften organisieren oder das Gästehaus in etwa 2 Stunden mit dem ÖPNV von Aachen aus 
-erreichen. 
-Eine spätere Anreise oder eine frühere Abreise ist ebenfalls möglich; es gibt keine Anwesenheitspflicht.
-
-{% include techturboimpressions2.html techturbo2impressions=site.data.techturbo26.techturbo2impressions %}
-
-Wenn ihr noch Fragen oder Anmerkungen habt, schreibt uns einfach!  
-**Wir freuen uns auf euch!**
-
-## Programm Vorschau:
-Das vorläufige Programm für dieses Jahr:
-{% include techturboimpressions4.html techturbo4impressions=site.data.techturbo26.techturbo4impressions %}
-
-<div class="row">
-  <div style="margin-left: auto; margin-right: auto;"><a href="https://shop.techaachen.de/TechAachen/TT26/" class="btn btn-primary btn-xl" title="Anmeldung">Anmeldung</a></div>
-</div>
-<br />
-
-## Sponsoren und Unterstützer
+<style>
+  #recap .recap-bild {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+  }
+</style>
 
 {% include sponsors.html sponsors=site.data.techturbo26.sponsors %}
 
