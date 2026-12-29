@@ -10,9 +10,14 @@
         {% assign endung = bild.extname | downcase %}
         {% if bild.path contains "/img/diashow/" %}
           {% if endung == ".jpg" or endung == ".jpeg" or endung == ".png" or endung == ".webp" %}
-            <div class="carousel-item{% if erstes %} active{% endif %}">
+            {% assign text = site.data.diashow[bild.name] %}
+            <div class="carousel-item{% if erstes %} active{% endif %}" tabindex="0">
               <img src="{{ bild.path | remove_first: '/' }}" class="d-block w-100"
-                   style="height: 400px; object-fit: cover;" alt="Aktuelles Foto unserer Mitglieder">
+                   style="height: 400px; object-fit: cover;"
+                   alt="{{ text | default: 'Aktuelles Foto unserer Mitglieder' | escape }}">
+              {% if text %}
+                <div class="bild-text">{{ text }}</div>
+              {% endif %}
             </div>
             {% assign erstes = false %}
           {% endif %}
@@ -30,3 +35,23 @@
     </a>
   </div>
 </section>
+
+<style>
+  #aktuellesCarousel .bild-text {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 1rem 15%;          /* Platz für die Pfeile */
+    background: rgba(0, 0, 0, 0.65);
+    color: #fff;
+    text-align: center;
+    opacity: 0;
+    transition: opacity 0.3s;
+  }
+
+  #aktuellesCarousel .carousel-item:hover .bild-text,
+  #aktuellesCarousel .carousel-item:focus .bild-text {
+    opacity: 1;
+  }
+</style>
