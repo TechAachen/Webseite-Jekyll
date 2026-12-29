@@ -5,7 +5,8 @@
   {% endif %}
   <div class="container-fluid">
     <div class="row">
-      {% for projekt in site.data.projekte %}
+      {% assign sortierte_projekte = site.data.projekte | sort: "anordnung", "last" %}
+      {% for projekt in sortierte_projekte %}
         {% if projekt.archived == include.archived %}
         <div class="col-lg-4 col-12 p-3">
           <div class="card h-100 shadow">
