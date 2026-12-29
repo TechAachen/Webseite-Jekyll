@@ -2,6 +2,7 @@
   archived: false
   image: "img/projects/techturbo_2025.jpg"
   link: "techturbo2026.html"
+  anordnung: "1"
   text_english: |
     Hello
   text: |
@@ -11,6 +12,7 @@
   archived: false
   image: "img/projects/techturbo_2025.jpg"
   link: "techturbo2026.html"
+  anordnung: "2"
   text_english: |
     Hello
   text: |
@@ -20,6 +22,7 @@
   archived: false
   image: "img/projects/techturbo_2025.jpg"
   link: "techturbo2026.html"
+  anordnung: "6"
   text_english: |
     Hello
   text: |
@@ -29,6 +32,7 @@
   archived: false
   image: "img/projects/techturbo_2025.jpg"
   link: "techturbo2026.html"
+  anordnung: "5"
   text_english: |
     Hello
   text: |
@@ -38,6 +42,7 @@
   archived: false
   image: "img/projects/techturbo_2025.jpg"
   link: "techturbo2026.html"
+  anordnung: "4"
   text_english: |
     Hello
   text: |
@@ -47,6 +52,7 @@
   archived: true
   image: "img/projects/techturbo_2025.jpg"
   link: "Sommerfest2026.html"
+  anordnung: "2"
   text_english: |
     Hello
   text: |
@@ -56,6 +62,7 @@
   archived: false
   image: "img/projects/NachwuchsförderungMINT.jpg"
   link: "Nachwuchsfoerderung_MINT.html"
+  anordnung: "3"
   text_english: |
     We visit schools in the Aachen region to introduce our student initiatives and exciting STEM degree programs, inspiring students to explore technology, science, and student engagement. Through presentations and demonstrations of our prototypes, we aim to attract new members, spark interest in our projects, and build opportunities for long-term financial support.
   text: |
@@ -65,6 +72,7 @@
   archived: true
   image: "img/projects/techturbo_2025.jpg"
   link: "techturbo2026.html"
+  anordnung: "1"
   text_english: |
     Nimm teil am 6. TechTurbo, unserem größten Workshop- und Networking-Wochenende in der Eifel.
     Vom 26.-29.11. sind wir (mit dir?) in der Eifel und genießen spannende Workshops, Schulungen und Vorträge, sowie unsere gegenseitige Gesellschaft.  
@@ -78,6 +86,7 @@
   archived: true
   image: "img/projects/kompetenz.jpg"
   link: "workshops.html"
+  anordnung: "3"
   text_english: |
     We organise regular workshops in which students from the various associations talk about relevant topics. Examples are: battery technology, fibre composite production, insurance or safety.
   text: |
@@ -87,6 +96,7 @@
   archived: true
   image: "img/projects/women-at-techaachen.jpg"
   link: "" ## TODO
+  anordnung: "4"
   text_english: |
     Wir sehen die Förderung von Frauen in technischen Studiengängen als großes Potential für die Vereine.
     Durch eine ausgeglichene Repräsentanz von allen Geschlechtern erhoffen wir uns auch in den Vereinen
@@ -100,6 +110,7 @@
   archived: true
   image: "img/projects/symposium-2022-header.jpg"
   link: "" ## TODO
+  anordnung: "5"
   text_english: |
     Auf dem TechAachen-Symposium zum Beginn stellen alle Vereine und Projekte Ihre
     Ergebnisse und Erfahrungen des letzten Jahres vor.
