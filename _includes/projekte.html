@@ -1,13 +1,8 @@
 <style>
   #projects .card-img {
     width: 100%;
-    height: 150px;        /* Bildhöhe */
+    height: 150px;
     object-fit: cover;
-  }
-  #projects .row {
-    max-width: 1100px;    /* gleiche Breite für beide Bereiche */
-    margin-left: auto;
-    margin-right: auto;
   }
 </style>
 
@@ -17,7 +12,7 @@
   <hr class="primary">
   {% endif %}
   <div class="container">
-    <div class="row">
+    <div class="row justify-content-center">
       {% assign sortierte_projekte = site.data.projekte | sort: "anordnung", "last" %}
       {% for projekt in sortierte_projekte %}
         {% if projekt.archived == include.archived %}
@@ -41,6 +36,7 @@
       {% endfor %}
     </div>
   </div>
+</section>
 </section>
 </section>
   </div>
