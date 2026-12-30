@@ -1,7 +1,7 @@
 - title: "TechAachen Werkstatt"
   archived: false
   image: "img/projects/techturbo_2025.jpg"
-  link: "techturbo2026.html"
+  #link: "techturbo2026.html"
   anordnung: "1"
   text_english: |
     Hello
