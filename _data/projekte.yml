@@ -6,7 +6,7 @@
   text_english: |
     Hello
   text: |
-    TechAachen e.V. möchte eine gemeinsame Arbeits- und Präsentationsfläche für technische Studierendenvereine schaffen. 
+    Eine großes Projekt ist eine gemeinsame Arbeits- und Präsentationsfläche für technische Studierendenvereine zu schaffen. 
     Sie soll Raum für kreative Ideen, technische Projekte und vereinsübergreifende Zusammenarbeit bieten. 
     Neben dem Wissensaustausch möchten wir Menschen für Technik, Innovation und Nachhaltigkeit begeistern 
     und die Projekte Aachener Studierender auch über die Stadtgrenzen hinaus bekannt machen.
@@ -14,12 +14,14 @@
 - title: "Workshops"
   archived: false
   image: "img/projects/techturbo_2025.jpg"
-  link: "techturbo2026.html"
+  link: ""
   anordnung: "2"
   text_english: |
     Hello
   text: |
-    Hallo
+    Wir organisieren in Zusammenarbeit mit verschiedenen Partnern, Workshops zu vielfältigen Themen. 
+    Dabei reicht das Angebot von technischen Inhalten bis hin zu alltäglichen Themen wie Gesundheit, Finanzen und Versicherungen. 
+    Ziel ist es, Wissen zu vermitteln, neue Fähigkeiten zu fördern und Studierenden die Möglichkeit zu geben, sich sowohl fachlich als auch persönlich weiterzuentwickeln.
 
 - title: "Gebündeltes Marketing"
   archived: false
