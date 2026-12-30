@@ -17,7 +17,7 @@
   <hr class="primary">
   {% endif %}
   <div class="container">
-    <div class="row justify-content-center">
+    <div class="row">
       {% assign sortierte_projekte = site.data.projekte | sort: "anordnung", "last" %}
       {% for projekt in sortierte_projekte %}
         {% if projekt.archived == include.archived %}
