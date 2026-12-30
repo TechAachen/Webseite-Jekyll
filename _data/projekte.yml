@@ -1,7 +1,7 @@
 - title: "TechAachen Werkstatt"
   archived: false
   image: "img/projects/techturbo_2025.jpg"
-  #link: "techturbo2026.html"
+  link: ""
   anordnung: "1"
   text_english: |
     Hello
@@ -10,7 +10,7 @@
     Sie soll Raum für kreative Ideen, technische Projekte und vereinsübergreifende Zusammenarbeit bieten. 
     Neben dem Wissensaustausch möchten wir Menschen für Technik, Innovation und Nachhaltigkeit begeistern 
     und die Projekte Aachener Studierender auch über die Stadtgrenzen hinaus bekannt machen.
-
+    
 - title: "Workshops"
   archived: false
   image: "img/projects/techturbo_2025.jpg"
