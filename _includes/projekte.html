@@ -11,7 +11,7 @@
   <h2 class="section-heading">{{ include.heading }}</h2>
   <hr class="primary">
   {% endif %}
-  <div class="container-fluid">
+  <div class="container">
     <div class="row">
       {% assign sortierte_projekte = site.data.projekte | sort: "anordnung", "last" %}
       {% for projekt in sortierte_projekte %}
