@@ -21,37 +21,47 @@
   text: |
     Wir organisieren in Zusammenarbeit mit verschiedenen Partnern, Workshops zu vielfältigen Themen. 
     Dabei reicht das Angebot von technischen Inhalten bis hin zu alltäglichen Themen wie Gesundheit, Finanzen und Versicherungen. 
-    Ziel ist es, Wissen zu vermitteln, neue Fähigkeiten zu fördern und Studierenden die Möglichkeit zu geben, sich sowohl fachlich als auch persönlich weiterzuentwickeln.
+    Ziel ist es, Wissen zu vermitteln, neue Fähigkeiten zu fördern und Studierenden die Möglichkeit zu geben, sich 
+    sowohl fachlich als auch persönlich weiterzuentwickeln.
 
 - title: "Gebündeltes Marketing"
   archived: false
   image: "img/projects/techturbo_2025.jpg"
-  link: "techturbo2026.html"
+  link: ""
   anordnung: "6"
   text_english: |
     Hello
   text: |
-    Hallo
+    Mit unseren Mitgliedsvereinen wollen wir gemeinsam Marketing bündeln. 
+    Durch Aktionen wie Hörsaalwerbung und gemeinsame Social-Media-Auftritte wollen wir mehr Studierende erreichen und die Sichtbarkeit der Vereine erhöhen. 
+    Ziel ist es, neue Mitglieder zu gewinnen, das Interesse an studentischem Engagement zu wecken und die vielfältigen Möglichkeiten der 
+    Vereinsarbeit in Aachen bekannter zu machen.
 
 - title: "Gemeinsamer Transporter"
   archived: false
   image: "img/projects/techturbo_2025.jpg"
-  link: "techturbo2026.html"
+  link: ""
   anordnung: "5"
   text_english: |
     Hello
   text: |
-    Hallo
+    Der TechAachen möchte einen gemeinsamen Transporter für seine Mitgliedsvereine organisieren. 
+    Da viele Vereine regelmäßig vor logistischen Herausforderungen stehen, soll ein gemeinschaftlich genutztes Fahrzeug 
+    den Transport von Material, Werkzeugen und Ausrüstung erleichtern. 
+    Durch die gemeinsame Nutzung und Finanzierung können Kosten gespart 
+    und die Vereine bei ihrer täglichen Arbeit sowie bei Veranstaltungen und Wettbewerben unterstützt werden.
 
 - title: "Anrechnung Vereinsarbeit"
   archived: false
   image: "img/projects/techturbo_2025.jpg"
-  link: "techturbo2026.html"
+  link: ""
   anordnung: "4"
   text_english: |
     Hello
   text: |
-    Hallo
+    Wir setzen uns dafür ein, dass ehrenamtliches Engagement in studentischen Vereinen auch im Studium anerkannt wird. 
+    Gemeinsam mit der FH Aachen und der RWTH Aachen möchten wir Möglichkeiten schaffen, durch Vereinsarbeit Credit Points zu erwerben. 
+    So soll studentisches Engagement stärker gewürdigt und die Verbindung zwischen praktischer Erfahrung und akademischer Ausbildung gestärkt werden.
 
 - title: "Sommerfest 2026"
   archived: true
@@ -61,7 +71,10 @@
   text_english: |
     Hello
   text: |
-    Hallo
+    Mit unserem Sommerfest auf dem Platanenplatz vor dem Hauptgebäude der RWTH Aachen haben wir unsere Mitgliedsvereine der Öffentlichkeit vorgestellt 
+    und Studierenden einen Einblick in die vielfältige technische Vereinslandschaft Aachens gegeben. 
+    Gleichzeitig bot das Fest den Mitgliedern die Möglichkeit, sich untereinander besser kennenzulernen, neue Kontakte zu knüpfen 
+    und die vereinsübergreifende Zusammenarbeit zu stärken. Nebenbei konnten wir hoffentlich auch einige neue Technikbegeisterte für unsere Vereine gewinnen!
     
 - title: "Nachwuchsförderung MINT"
   archived: false
@@ -69,9 +82,14 @@
   link: "Nachwuchsfoerderung_MINT.html"
   anordnung: "3"
   text_english: |
-    We visit schools in the Aachen region to introduce our student initiatives and exciting STEM degree programs, inspiring students to explore technology, science, and student engagement. Through presentations and demonstrations of our prototypes, we aim to attract new members, spark interest in our projects, and build opportunities for long-term financial support.
+    We visit schools in the Aachen region to introduce our student initiatives and exciting STEM degree programs, inspiring students 
+    to explore technology, science, and student engagement. Through presentations and demonstrations of our prototypes, we 
+    aim to attract new members, spark interest in our projects, and build opportunities for long-term financial support.
   text: |
-    Wir besuchen Schulen im Aachener Raum, um unsere studentischen Initiativen und spannende MINT-Studiengänge vorzustellen und Schülerinnen und Schüler für Technik, Wissenschaft und studentisches Engagement zu begeistern. Dabei möchten wir frühzeitig neue Mitglieder gewinnen, Einblicke in unsere Projekte und Prototypen geben und langfristig eine finanzielle Unterstützung für unsere Initiativen ermöglichen.
+    Wir besuchen Schulen im Aachener Raum, um unsere studentischen Initiativen und spannende MINT-Studiengänge vorzustellen 
+    und Schülerinnen und Schüler für Technik, Wissenschaft und studentisches Engagement zu begeistern. 
+    Dabei möchten wir frühzeitig neue Mitglieder gewinnen, Einblicke in unsere Projekte 
+    und Prototypen geben und langfristig eine finanzielle Unterstützung für unsere Initiativen ermöglichen.
 
 - title: "TechTurbo2026"
   archived: true
@@ -83,9 +101,11 @@
     Vom 26.-29.11. sind wir (mit dir?) in der Eifel und genießen spannende Workshops, Schulungen und Vorträge, sowie unsere gegenseitige Gesellschaft.  
     Die Anmeldung ist bis zum ~~16.~~ 24.11.2026 offen für alle Studierende (nicht nur aus den Initiativen):
   text: |
-    Nimm teil am 6. TechTurbo, unserem größten Workshop- und Networking-Wochenende in der Eifel.
-    Vom 26.-29.11. sind wir (mit dir?) in der Eifel und genießen spannende Workshops, Schulungen und Vorträge, sowie unsere gegenseitige Gesellschaft.  
-    Die Anmeldung ist bis zum ~~16.~~ 24.11.2026 offen für alle Studierende (nicht nur aus den Initiativen):
+    Der TechTurbo war mit rund 60 Teilnehmenden das bisher größte Event von TechAachen! 
+    Studierende der RWTH und FH Aachen kamen zusammen, um sich mit anderen technikbegeisterten Studierenden und Initiativen auszutauschen, neue 
+    Kontakte zu knüpfen und an spannenden Workshops teilzunehmen. 
+    Neben technischen Einblicken und interessanten Gesprächen kam auch das gemeinsame Naturerlebnis in der Eifel nicht zu kurz. 
+    Ein gelungenes Event voller Austausch, Vernetzung und Gemeinschaft!
 
 - title: "Kompetenztreffen"
   archived: true
