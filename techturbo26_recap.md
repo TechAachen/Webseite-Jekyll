@@ -34,7 +34,7 @@ Auch abseits der Arbeitsräume war einiges geboten, vom Wandern über Sport in d
 </div>
 <div class="karte">
 <h3></h3>
-<div class="bildrahmen"><img src="img/projects/WorkshopAgenticAI.jpeg" alt="Autak im Mathematikkurs"></div>
+<div class="bildrahmen"><img src="img/projects/Eifel.HEIC" alt="Autak im Mathematikkurs"></div>
 </div>
 </div>
 
