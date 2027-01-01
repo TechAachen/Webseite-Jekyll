@@ -12,11 +12,6 @@ Auch abseits der Arbeitsräume war einiges geboten, vom Wandern über Sport in d
 An diesen Workshops konnte man teilnehmen:
 {% include techturboimpressions4.html techturbo4impressions=site.data.techturbo26.techturbo4impressions %}
 
-<div class="row">
-  <div style="margin-left: auto; margin-right: auto;"><a href="https://shop.techaachen.de/TechAachen/TT26/" class="btn btn-primary btn-xl" title="Anmeldung">Anmeldung</a></div>
-</div>
-<br />
-
 ## Sponsoren und Unterstützer
 
 {% include sponsors.html sponsors=site.data.techturbo26.sponsors %}
