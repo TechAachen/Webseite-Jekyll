@@ -66,5 +66,5 @@ An diesen Workshops konnte man teilnehmen:
 
 {% include persons.html persons=site.data.techturbo26.persons %}
 
-
+<br>
 ## Ein großes Dankeschön an alle, die dabei waren, sowie an unsere Förderer und Sponsoren, die das Wochenende möglich gemacht haben!
