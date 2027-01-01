@@ -28,7 +28,7 @@ Auch abseits der Arbeitsräume war einiges geboten, vom Wandern über Sport in d
 </div>
 <div class="col-sm-6 mb-4">
 <div class="card shadow-sm"><div class="card-body">
-<img src="img/projects/Eifel.HEIC" alt="Eifel" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover;">
+<img src="img/projects/Eifel.jpg" alt="Eifel" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover;">
 </div></div>
 </div>
 <div class="col-sm-6 mb-4">
