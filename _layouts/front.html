@@ -13,11 +13,19 @@
 
 <br>
 
+{% include aktuelles.html %}
+
+<br>
+
+{% include uebersicht_termine.html %}
+
+<br>
+
 {% include projekte.html archived=false heading="Projekte im Dachverband" %}
 
-<div class="row">
-  <div style="margin-left: auto; margin-right: auto;"><a href="past_projects.html" class="btn btn-default" title="Vergangene Projekte">Vergangene Projekte</a></div>
-</div>
+<br>
+
+{% include projekte.html archived=true heading="Vergangene Projekte" %}
 
 <!-- {% include card.html title="Unterstützer und Partner" image375="img/cards/placeholder_quote_375.svg" image690="img/cards/placeholder_quote_690.svg" image1110="img/cards/placeholder_quote_1110.svg"
 imagealt="Gruppenfoto" overlayheadline="\"...Zeigen was neben dem Studium geht.\"" text="" buttonlink="contact.html"
@@ -27,9 +35,10 @@ buttontext="Auch Unterstützer werden" %} -->
     imagealt="Sonnenwagenschieben" overlayheadline="Mit anpacken?" text="" buttonlink="contact.html"
     buttontext="Nimm Kontakt mit uns auf!" %}
 
+</div>
+
 {% include footer.html %}
 {% include scripts.html %}
 
-</div>
 </body>
 </html>

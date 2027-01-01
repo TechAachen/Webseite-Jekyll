@@ -1,0 +1,63 @@
+<section>
+  <h2 class="section-heading text-center">Aktuelles</h2>
+  <hr class="primary">
+  <div class="container">
+    <div class="row">
+      <div class="col-12 px-3">
+        <div id="aktuellesCarousel" class="carousel slide card rounded shadow overflow-hidden"
+             data-ride="carousel" data-interval="3000">
+
+          <div class="carousel-inner">
+            {% assign erstes = true %}
+            {% for bild in site.static_files %}
+              {% assign endung = bild.extname | downcase %}
+              {% if bild.path contains "/img/diashow/" %}
+                {% if endung == ".jpg" or endung == ".jpeg" or endung == ".png" or endung == ".webp" %}
+                  {% assign text = site.data.diashow[bild.name] %}
+                  <div class="carousel-item{% if erstes %} active{% endif %}" tabindex="0">
+                    <img src="{{ bild.path | remove_first: '/' }}" class="d-block w-100"
+                         style="height: 400px; object-fit: cover;"
+                         alt="{{ text | default: 'Aktuelles Foto unserer Mitglieder' | escape }}">
+                    {% if text %}
+                      <div class="bild-text">{{ text }}</div>
+                    {% endif %}
+                  </div>
+                  {% assign erstes = false %}
+                {% endif %}
+              {% endif %}
+            {% endfor %}
+          </div>
+
+          <a class="carousel-control-prev" href="#aktuellesCarousel" role="button" data-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="sr-only">Zurück</span>
+          </a>
+          <a class="carousel-control-next" href="#aktuellesCarousel" role="button" data-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="sr-only">Weiter</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  #aktuellesCarousel .bild-text {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 1rem 15%;
+    background: rgba(0, 0, 0, 0.65);
+    color: #fff;
+    text-align: center;
+    opacity: 0;
+    transition: opacity 0.3s;
+  }
+
+  #aktuellesCarousel .carousel-item:hover .bild-text,
+  #aktuellesCarousel .carousel-item:focus .bild-text {
+    opacity: 1;
+  }
+</style>
