@@ -9,51 +9,48 @@ Vom 26. bis 29. November 2026 ging es für ungefähr 60 Studierende in die Eifel
 Weiter unten gibt es eine Auswahl an Bildern, die unser Wochenende ein bisschen wiederspiegeln.
 Auch abseits der Arbeitsräume war einiges geboten, vom Wandern über Sport in der Turnhalle bis zu gemütlichen Abenden mit Musik und Glühwein am Kamin.
 
-<style>
-.galerie { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px 16px; margin: 0 0 48px 0; }
-.karte { display: flex; flex-direction: column; }
-.karte h3 { font-size: 1.25rem; margin: 0 0 10px 0; }
-.bildrahmen { margin-top: auto; overflow: hidden; border-radius: 14px; box-shadow: 0 6px 18px rgba(0,0,0,0.15); }
-.bildrahmen img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; transition: transform 0.4s ease; }
-.bildrahmen:hover img { transform: scale(1.07); }
-@media (max-width: 600px) { .galerie { grid-template-columns: 1fr; } }
-</style>
-
-<div class="galerie">
-<div class="karte">
-<h3></h3>
-<div class="bildrahmen"><img src="img/projects/Gruppenbild.jpeg" alt="Segelflugzeug der FVA auf dem Schulhof"></div>
+<div class="container-fluid">
+<div class="row justify-content-center">
+<div class="col-sm-6 mb-4">
+<div class="card shadow-sm"><div class="card-body">
+<img src="img/projects/Gruppenbild.jpeg" alt="Gruppenbild" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover;">
+</div></div>
 </div>
-<div class="karte">
-<h3></h3>
-<div class="bildrahmen"><img src="img/projects/Küche1.jpeg" alt="SpaceTeam Aachen im Informatikkurs"></div>
+<div class="col-sm-6 mb-4">
+<div class="card shadow-sm"><div class="card-body">
+<img src="img/projects/Küche1.jpeg" alt="In der Küche" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover;">
+</div></div>
 </div>
-<div class="karte">
-<h3></h3>
-<div class="bildrahmen"><img src="img/projects/Projektarbeit2.jpg" alt="MoonAixperts im Biologiekurs"></div>
+<div class="col-sm-6 mb-4">
+<div class="card shadow-sm"><div class="card-body">
+<img src="img/projects/Projektarbeit2.jpg" alt="Projektarbeit" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover;">
+</div></div>
 </div>
-<div class="karte">
-<h3></h3>
-<div class="bildrahmen"><img src="img/projects/Eifel.HEIC" alt="Autak im Mathematikkurs"></div>
+<div class="col-sm-6 mb-4">
+<div class="card shadow-sm"><div class="card-body">
+<img src="img/projects/Eifel.jpg" alt="Eifel" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover;">
+</div></div>
 </div>
+<div class="col-sm-6 mb-4">
+<div class="card shadow-sm"><div class="card-body">
+<img src="img/projects/WorkshopCADFEM1.jpg" alt="Workshop CADFEM" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover;">
+</div></div>
 </div>
-
-<div class="galerie">
-<div class="karte">
-<h3></h3>
-<div class="bildrahmen"><img src="img/projects/WorkshopCADFEM1.jpg" alt="Überschrift 5"></div>
+<div class="col-sm-6 mb-4">
+<div class="card shadow-sm"><div class="card-body">
+<img src="img/projects/WorkshopGregorBransky.jpg" alt="Workshop Gregor Bransky" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover;">
+</div></div>
 </div>
-<div class="karte">
-<h3></h3>
-<div class="bildrahmen"><img src="img/projects/WorkshopGregorBransky.jpg" alt="Überschrift 6"></div>
+<div class="col-sm-6 mb-4">
+<div class="card shadow-sm"><div class="card-body">
+<img src="img/projects/WorkshopPearlCap.jpg" alt="Workshop PearlCap" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover;">
+</div></div>
 </div>
-<div class="karte">
-<h3></h3>
-<div class="bildrahmen"><img src="img/projects/WorkshopPearlCap.jpg" alt="Überschrift 7"></div>
+<div class="col-sm-6 mb-4">
+<div class="card shadow-sm"><div class="card-body">
+<img src="img/projects/WorkshopWürthElektronik2.jpg" alt="Workshop Würth Elektronik" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover;">
+</div></div>
 </div>
-<div class="karte">
-<h3></h3>
-<div class="bildrahmen"><img src="img/projects/WorkshopWürthElektronik2.jpg" alt="Überschrift 8"></div>
 </div>
 </div>
 
