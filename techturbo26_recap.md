@@ -26,4 +26,4 @@ An diesen Workshops konnte man teilnehmen:
 {% include persons.html persons=site.data.techturbo26.persons %}
 
 
-##Ein großes Dankeschön an alle, die dabei waren, sowie an unsere Förderer und Sponsoren, die das Wochenende möglich gemacht haben. Bis zum nächsten Mal!
+## Ein großes Dankeschön an alle, die dabei waren, sowie an unsere Förderer und Sponsoren, die das Wochenende möglich gemacht haben. Bis zum nächsten Mal!
