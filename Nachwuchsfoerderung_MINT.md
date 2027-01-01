@@ -10,7 +10,7 @@ Ein Segelflugzeug auf dem Schulhof – kurz vor den Sommerferien sorgte dieses u
 
 
 ## Segelflugzeug der FVA auf dem Schulhof
-<img src="img/projects/Nachwuchsförderung_MINT.jpg" alt="SpaceTeam Aachen im Mathematikkurs" style="width: 60%; height: auto;">
+<img src="img/projects/NachwuchsförderungMINT.jpg" alt="SpaceTeam Aachen im Mathematikkurs" style="width: 60%; height: auto;">
 
 ## SpaceTeam Aachen im Informatik Kurs
 <img src="img/projects/MINT_SpaceTeam.JPG" alt="SpaceTeam Aachen im Mathematikkurs" style="width: 60%; height: auto;">
