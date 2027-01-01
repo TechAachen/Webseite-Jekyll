@@ -5,7 +5,7 @@ titleimg1110: img/diashow/Gruppenbild.jpeg
 slogan: TechTurbo 2026
 ---
 ## Unser Wochenende in der Eifel
-Vom 26. bis 29. November 2026 ging es für über 100 Studierende in die Eifel, ins Gästehaus Auszeit Eifel in Gemünd. Auf dem Programm standen Workshops, Austausch und Teamarbeit, um technische Skills zu erweitern, Projekte voranzubringen und sich zu vernetzen.
+Vom 26. bis 29. November 2026 ging es für ungefähr 60 Studierende in die Eifel, ins Gästehaus Auszeit Eifel in Gemünd. Auf dem Programm standen Workshops, Austausch und Teamarbeit, um technische Skills zu erweitern, Projekte voranzubringen und sich zu vernetzen.
 Auch abseits der Arbeitsräume war einiges geboten, vom Wandern über Sport in der Turnhalle bis zu gemütlichen Abenden mit Musik und Glühwein am Kamin.
 
 ## Programm:
