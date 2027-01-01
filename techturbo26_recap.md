@@ -25,34 +25,34 @@ Auch abseits der Arbeitsräume war einiges geboten, vom Wandern über Sport in d
 <div class="bildrahmen"><img src="img/projects/Gruppenbild.jpeg" alt="Segelflugzeug der FVA auf dem Schulhof"></div>
 </div>
 <div class="karte">
-<h3>SpaceTeam Aachen im Informatikkurs</h3>
+<h3></h3>
 <div class="bildrahmen"><img src="img/projects/Küche1.jpeg" alt="SpaceTeam Aachen im Informatikkurs"></div>
 </div>
 <div class="karte">
-<h3>MoonAixperts im Biologiekurs</h3>
+<h3></h3>
 <div class="bildrahmen"><img src="img/projects/Projektarbeit2.jpg" alt="MoonAixperts im Biologiekurs"></div>
 </div>
 <div class="karte">
-<h3>Autak im Mathematikkurs</h3>
+<h3></h3>
 <div class="bildrahmen"><img src="img/projects/WorkshopAgenticAI.jpeg" alt="Autak im Mathematikkurs"></div>
 </div>
 </div>
 
 <div class="galerie">
 <div class="karte">
-<h3>Überschrift 5</h3>
+<h3></h3>
 <div class="bildrahmen"><img src="img/projects/WorkshopCADFEM1.jpg" alt="Überschrift 5"></div>
 </div>
 <div class="karte">
-<h3>Überschrift 6</h3>
+<h3></h3>
 <div class="bildrahmen"><img src="img/projects/WorkshopGregorBransky.jpg" alt="Überschrift 6"></div>
 </div>
 <div class="karte">
-<h3>Überschrift 7</h3>
+<h3></h3>
 <div class="bildrahmen"><img src="img/projects/WorkshopPearlCap.jpg" alt="Überschrift 7"></div>
 </div>
 <div class="karte">
-<h3>Überschrift 8</h3>
+<h3></h3>
 <div class="bildrahmen"><img src="img/projects/WorkshopWürthElektronik2.jpg" alt="Überschrift 8"></div>
 </div>
 </div>
