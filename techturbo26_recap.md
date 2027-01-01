@@ -71,4 +71,4 @@ An diesen Workshops konnte man teilnehmen:
 
 
 ## Ein großes Dankeschön an alle, die dabei waren, sowie an unsere Förderer und Sponsoren, die das Wochenende möglich gemacht haben. 
-Bis zum nächsten Mal!
+## Bis zum nächsten Mal!
