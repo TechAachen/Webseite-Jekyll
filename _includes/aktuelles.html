@@ -41,3 +41,23 @@
     </div>
   </div>
 </section>
+
+<style>
+  #aktuellesCarousel .bild-text {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 1rem 15%;
+    background: rgba(0, 0, 0, 0.65);
+    color: #fff;
+    text-align: center;
+    opacity: 0;
+    transition: opacity 0.3s;
+  }
+
+  #aktuellesCarousel .carousel-item:hover .bild-text,
+  #aktuellesCarousel .carousel-item:focus .bild-text {
+    opacity: 1;
+  }
+</style>
